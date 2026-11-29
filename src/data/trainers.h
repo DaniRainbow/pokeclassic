@@ -3924,7 +3924,7 @@ const struct Trainer gTrainers[] = {
 	},
 //Saffron Dojo
     [SPARRING_PARTNER_ATTACK] = {
-        .partyFlags = F_TRAINER_PARTY_HELD_ITEM,
+        .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
         .trainerClass = TRAINER_CLASS_BLACK_BELT,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
         .trainerPic = TRAINER_PIC_BLACK_BELT,
@@ -3933,7 +3933,7 @@ const struct Trainer gTrainers[] = {
         .doubleBattle = FALSE,
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_DojoAttack),
-        .party = {.NoItemCustomMoves = sParty_DojoAttack}
+        .party = {.ItemCustomMoves = sParty_DojoAttack}
     },
     [SPARRING_PARTNER_DEFENSE] = {
         .partyFlags = F_TRAINER_PARTY_HELD_ITEM,
@@ -3948,7 +3948,7 @@ const struct Trainer gTrainers[] = {
         .party = {.NoItemDefaultMoves = sParty_DojoDefense}
     },
     [SPARRING_PARTNER_SPATTACK] = {
-        .partyFlags = F_TRAINER_PARTY_CUSTOM_MOVESET,
+        .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
         .trainerClass = TRAINER_CLASS_BLACK_BELT,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
         .trainerPic = TRAINER_PIC_BLACK_BELT,
@@ -3957,7 +3957,7 @@ const struct Trainer gTrainers[] = {
         .doubleBattle = FALSE,
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_DojoSPAttack),
-        .party = {.NoItemDefaultMoves = sParty_DojoSPAttack}
+        .party = {.ItemCustomMoves = sParty_DojoSPAttack}
     },
     [SPARRING_PARTNER_SPDEFENSE] = {
         .partyFlags = F_TRAINER_PARTY_HELD_ITEM,

@@ -6280,7 +6280,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_DojoHP[] = {
         .species = SPECIES_WIGGLYTUFF, //HP
     },
 };
-static const struct TrainerMonNoItemCustomMoves sParty_DojoAttack[] = {
+static const struct TrainerMonItemCustomMoves sParty_DojoAttack[] = {
     {
         .iv = 100,
         .lvl = 35,
@@ -6306,26 +6306,30 @@ static const struct TrainerMonNoItemCustomMoves sParty_DojoAttack[] = {
         .moves = {MOVE_FORESIGHT, MOVE_KARATE_CHOP, MOVE_VITAL_THROW, MOVE_LEER},
     },
 };
-static const struct TrainerMonNoItemDefaultMoves sParty_DojoSPAttack[] = {
+static const struct TrainerMonItemCustomMoves sParty_DojoSPAttack[] = {
     {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_ALAKAZAM, //SPATTACK
+        .moves = {MOVE_PSYBEAM, MOVE_GUARD_SWAP, MOVE_PSYCHO_CUT, MOVE_FORESIGHT},
     },
     {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_ALAKAZAM, //SPATTACK
+        .moves = {MOVE_PSYBEAM, MOVE_GUARD_SWAP, MOVE_PSYCHO_CUT, MOVE_FORESIGHT},
     },
     {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_ALAKAZAM, //SPATTACK
+        .moves = {MOVE_PSYBEAM, MOVE_GUARD_SWAP, MOVE_PSYCHO_CUT, MOVE_FORESIGHT},
     },
     {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_ALAKAZAM, //SPATTACK
+        .moves = {MOVE_PSYBEAM, MOVE_GUARD_SWAP, MOVE_PSYCHO_CUT, MOVE_FORESIGHT},
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_DojoDefense[] = {
