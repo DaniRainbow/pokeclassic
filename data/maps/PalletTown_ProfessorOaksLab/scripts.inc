@@ -805,6 +805,7 @@ PalletTown_ProfessorOaksLab_EventScript_Aide1::
 	lock
 	faceplayer
 	goto_if_unset FLAG_REGISTERED_AIDE, PalletTown_ProfessorOaksLab_StudyAsOaksAide
+	goto_if_unset FLAG_BADGE02_GET, PalletTown_ProfessorOaksLab_YouArentAfraidOfMisty
 	goto_if_unset FLAG_RECEIVED_HM05, PalletTown_ProfessorOaksLab_NOFlash
 	goto_if_unset FLAG_RECEIVED_AIDE_EVERSTONE, PalletTown_ProfessorOaksLab_NOEverstone
 	goto_if_unset FLAG_RECEIVED_ITEMFINDER, PalletTown_ProfessorOaksLab_NOItemfinder
@@ -833,6 +834,21 @@ PalletTown_ProfessorOaksLab_Text_StudyAsOaksAide2:
 	.string "to say before and that has not\l"
 	.string "changed. Enjoy your stay.$"
 
+PalletTown_ProfessorOaksLab_YouArentAfraidOfMisty::
+	msgbox PalletTown_ProfessorOaksLab_Text_AfraidOfMisty, MSGBOX_NPC
+	release
+	end
+
+PalletTown_ProfessorOaksLab_Text_AfraidOfMisty:
+	.string "... what's that?\n"
+	.string "You're looking for Cedar?\p"
+	.string "I'm afraid she's not here but\n"
+	.string "she shouldn't be busy yet.\p"
+	.string "She was told to keep an eye on you,\n"
+	.string "but you haven't even defeated the\l"
+	.string "gym in Cerulean City yet.\p"
+	.string "You're not afraid of Misty right?$"
+
 PalletTown_ProfessorOaksLab_NOFlash::
 	msgbox PalletTown_ProfessorOaksLab_Text_NOFlash, MSGBOX_NPC
 	release
@@ -844,8 +860,8 @@ PalletTown_ProfessorOaksLab_Text_NOFlash:
 	.string "I'm afraid she's not here but\n"
 	.string "I do know where she should be.\p"
 	.string "She was told to head to Route 2.\n"
-	.string "She's east of the regrowing CUT trees.\p"
-	.string "You can't CUT trees without the proper\n"
+	.string "She's east of the regrowing Cut trees.\p"
+	.string "You can't Cut trees without the proper\n"
 	.string "badge, but you can get behind them if\l"
 	.string "you take Diglett Cave from Vermillion.$"
 
