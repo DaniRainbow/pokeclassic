@@ -27,9 +27,9 @@ SaffronCity_Dojo_Reset::
 SaffronCity_Dojo_OffenseMaster::
 	lock
 	faceplayer
-	msgbox SaffronCity_Dojo_Text_IAmTheOffenseMaster, MSGBOX_DEFAULT
 	goto_if_set FLAG_RECEIVED_HITMONCHAN, SaffronCity_Dojo_TrainWithMyPupils
 	goto_if_set FLAG_DOJO_OFFENSE_MASTER_DEFEATED, SaffronCity_Dojo_EventScript_DefeatOffenseMaster
+	msgbox SaffronCity_Dojo_Text_IAmTheOffenseMaster, MSGBOX_DEFAULT
 	goto_if_unset FLAG_DOJO_OFFENSE_1, SaffronCity_Dojo_EventScript_DefeatMyPupils
 	goto_if_unset FLAG_DOJO_OFFENSE_2, SaffronCity_Dojo_EventScript_DefeatMyPupils
 	goto_if_unset FLAG_DOJO_OFFENSE_3, SaffronCity_Dojo_EventScript_DefeatMyPupils
@@ -125,9 +125,9 @@ SaffronCity_Dojo_EventScript_TransferHitmonchan::
 SaffronCity_Dojo_DefenseMaster::
 	lock
 	faceplayer
-	msgbox SaffronCity_Dojo_Text_IAmTheDefenseMaster, MSGBOX_DEFAULT
 	goto_if_set FLAG_RECEIVED_HITMONLEE, SaffronCity_Dojo_TrainWithMyPupilsDefense
 	goto_if_set FLAG_DOJO_DEFENSE_MASTER_DEFEATED, SaffronCity_Dojo_EventScript_DefeatDefenseMaster
+	msgbox SaffronCity_Dojo_Text_IAmTheDefenseMaster, MSGBOX_DEFAULT
 	goto_if_unset FLAG_DOJO_DEFENSE_1, SaffronCity_Dojo_EventScript_DefeatMyPupils
 	goto_if_unset FLAG_DOJO_DEFENSE_2, SaffronCity_Dojo_EventScript_DefeatMyPupils
 	goto_if_unset FLAG_DOJO_DEFENSE_3, SaffronCity_Dojo_EventScript_DefeatMyPupils
