@@ -29,16 +29,14 @@ SaffronCity_Dojo_OffenseMaster::
 	faceplayer
 	msgbox SaffronCity_Dojo_Text_IAmTheOffenseMaster, MSGBOX_DEFAULT
 	goto_if_set FLAG_RECEIVED_HITMONCHAN, SaffronCity_Dojo_TrainWithMyPupils
+	goto_if_set FLAG_DOJO_OFFENSE_MASTER_DEFEATED, SaffronCity_Dojo_EventScript_DefeatOffenseMaster
 	goto_if_unset FLAG_DOJO_OFFENSE_1, SaffronCity_Dojo_EventScript_DefeatMyPupils
 	goto_if_unset FLAG_DOJO_OFFENSE_2, SaffronCity_Dojo_EventScript_DefeatMyPupils
 	goto_if_unset FLAG_DOJO_OFFENSE_3, SaffronCity_Dojo_EventScript_DefeatMyPupils
-	goto_if_unset FLAG_DOJO_OFFENSE_MASTER_DEFEATED, SaffronCity_Dojo_EventScript_DefeatOffenseMaster
-	msgbox SaffronCityDojo_Text_ProvedYourselfOffensive, MSGBOX_DEFAULT
-	setvar VAR_TEMP_1, SPECIES_HITMONCHAN
-	givemon SPECIES_HITMONCHAN, 25, ITEM_NONE
-	goto_if_eq VAR_RESULT, 0, SaffronCity_Dojo_EventScript_HitmonchanParty
-	goto_if_eq VAR_RESULT, 1, SaffronCity_Dojo_EventScript_HitmonchanPC
-	goto_if_eq VAR_RESULT, 2, SaffronCity_Dojo_EventScript_NoRoomForPokemon
+	trainerbattle_single SAFFRON_OFFENSE_MASTER, SaffronCity_Dojo_Text_MasterIntro, SaffronCity_Dojo_Text_MasterDefeat
+	setflag FLAG_DOJO_OFFENSE_MASTER_DEFEATED
+	msgbox SaffronCity_Dojo_Text_MasterPostBattle MSGBOX_AUTOCLOSE
+	release
 	end
 
 SaffronCity_Dojo_Text_IAmTheOffenseMaster::
@@ -71,13 +69,19 @@ SaffronCity_Dojo_Text_TrainWithMyPupilsOffense::
 	.string "training.$"
 
 SaffronCityDojo_Text_ProvedYourselfOffensive::
-	.string "So, you have defeated all my pupils.\p"
 	.string "I see you've proven yourself capable\n"
 	.string "of surviving the strongest offense!\p"
 	.string "For that, you have earned this\n"
 	.string "Pokémon... Hitmonchan!$"
 
 SaffronCity_Dojo_EventScript_DefeatOffenseMaster::
+	msgbox SaffronCityDojo_Text_ProvedYourselfOffensive, MSGBOX_DEFAULT
+	setvar VAR_TEMP_1, SPECIES_HITMONCHAN
+	givemon SPECIES_HITMONCHAN, 25, ITEM_NONE
+	goto_if_eq VAR_RESULT, 0, SaffronCity_Dojo_EventScript_HitmonchanParty
+	goto_if_eq VAR_RESULT, 1, SaffronCity_Dojo_EventScript_HitmonchanPC
+	goto_if_eq VAR_RESULT, 2, SaffronCity_Dojo_EventScript_NoRoomForPokemon
+	end
 
 SaffronCity_Dojo_EventScript_HitmonchanParty::
 	call SaffronCity_Dojo_EventScript_GetHitmonchan
@@ -123,16 +127,14 @@ SaffronCity_Dojo_DefenseMaster::
 	faceplayer
 	msgbox SaffronCity_Dojo_Text_IAmTheDefenseMaster, MSGBOX_DEFAULT
 	goto_if_set FLAG_RECEIVED_HITMONLEE, SaffronCity_Dojo_TrainWithMyPupilsDefense
+	goto_if_set FLAG_DOJO_DEFENSE_MASTER_DEFEATED, SaffronCity_Dojo_EventScript_DefeatDefenseMaster
 	goto_if_unset FLAG_DOJO_DEFENSE_1, SaffronCity_Dojo_EventScript_DefeatMyPupils
 	goto_if_unset FLAG_DOJO_DEFENSE_2, SaffronCity_Dojo_EventScript_DefeatMyPupils
 	goto_if_unset FLAG_DOJO_DEFENSE_3, SaffronCity_Dojo_EventScript_DefeatMyPupils
-	goto_if_unset FLAG_DOJO_DEFENSE_MASTER_DEFEATED, SaffronCity_Dojo_EventScript_DefeatDefenseMaster
-	msgbox SaffronCityDojo_Text_ProvedYourselfDefensive, MSGBOX_DEFAULT
-	setvar VAR_TEMP_1, SPECIES_HITMONLEE
-	givemon SPECIES_HITMONLEE, 25, ITEM_NONE
-	goto_if_eq VAR_RESULT, 0, SaffronCity_Dojo_EventScript_HitmonleeParty
-	goto_if_eq VAR_RESULT, 1, SaffronCity_Dojo_EventScript_HitmonleePC
-	goto_if_eq VAR_RESULT, 2, SaffronCity_Dojo_EventScript_NoRoomForPokemon
+	trainerbattle_single SAFFRON_DEFENSE_MASTER, SaffronCity_Dojo_Text_MasterIntro, SaffronCity_Dojo_Text_MasterDefeat
+	setflag FLAG_DOJO_DEFENSE_MASTER_DEFEATED
+	msgbox SaffronCity_Dojo_Text_MasterPostBattle MSGBOX_AUTOCLOSE
+	release
 	end
 
 SaffronCity_Dojo_Text_IAmTheDefenseMaster::
@@ -140,6 +142,16 @@ SaffronCity_Dojo_Text_IAmTheDefenseMaster::
 	.string "My pupils have mastered the art\n"
 	.string "defense, and their Pokémon all\l"
 	.string "reflect that.$"
+
+SaffronCity_Dojo_Text_MasterIntro:
+	.string "So, you have defeated all my pupils.\p"
+	.string "Allow me to be your final test.$"
+
+SaffronCity_Dojo_Text_MasterDefeat:
+	.string "I've seen enough.$"
+
+SaffronCity_Dojo_Text_MasterPostBattle:
+	.string "You were a formidable opponent.$"
 
 SaffronCity_Dojo_TrainWithMyPupilsDefense::
 	msgbox SaffronCity_Dojo_Text_TrainWithMyPupilsDefense, MSGBOX_DEFAULT
@@ -155,13 +167,19 @@ SaffronCity_Dojo_Text_TrainWithMyPupilsDefense::
 	.string "training as well.$"
 
 SaffronCityDojo_Text_ProvedYourselfDefensive::
-	.string "So, you have defeated all my pupils.\p"
 	.string "I see you've proven yourself capable\n"
 	.string "of breaking the strongest defense!\p"
 	.string "For that, you have earned this\n"
 	.string "Pokémon... Hitmonlee!$"
 
 SaffronCity_Dojo_EventScript_DefeatDefenseMaster::
+	msgbox SaffronCityDojo_Text_ProvedYourselfDefensive, MSGBOX_DEFAULT
+	setvar VAR_TEMP_1, SPECIES_HITMONLEE
+	givemon SPECIES_HITMONLEE, 25, ITEM_NONE
+	goto_if_eq VAR_RESULT, 0, SaffronCity_Dojo_EventScript_HitmonleeParty
+	goto_if_eq VAR_RESULT, 1, SaffronCity_Dojo_EventScript_HitmonleePC
+	goto_if_eq VAR_RESULT, 2, SaffronCity_Dojo_EventScript_NoRoomForPokemon
+	end
 
 SaffronCity_Dojo_EventScript_HitmonleeParty::
 	call SaffronCity_Dojo_EventScript_GetHitmonlee
