@@ -221,8 +221,8 @@
 #define FLAG_MISSING_PECHA_BERRY          	0xCA
 #define FLAG_MET_MAGAZINE_DANI           	0xCB
 #define FLAG_DEFEATED_PKMNRNGR_ALEX         0xCC
-#define FLAG_UNUSED_0x0CD    				0xCD
-#define FLAG_UNUSED_0x0CE    				0xCE
+#define FLAG_DOJO_DEFENSE_MASTER_DEFEATED   0xCD
+#define FLAG_DOJO_OFFENSE_MASTER_DEFEATED   0xCE
 #define FLAG_UNUSED_0x0CF        			0xCF
 #define FLAG_UNUSED_0x0D0   				0xD0
 #define FLAG_UNUSED_0x0D1           		0xD1

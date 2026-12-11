@@ -32,6 +32,7 @@ SaffronCity_Dojo_OffenseMaster::
 	goto_if_unset FLAG_DOJO_OFFENSE_1, SaffronCity_Dojo_EventScript_DefeatMyPupils
 	goto_if_unset FLAG_DOJO_OFFENSE_2, SaffronCity_Dojo_EventScript_DefeatMyPupils
 	goto_if_unset FLAG_DOJO_OFFENSE_3, SaffronCity_Dojo_EventScript_DefeatMyPupils
+	goto_if_unset FLAG_DOJO_OFFENSE_MASTER_DEFEATED, SaffronCity_Dojo_EventScript_DefeatOffenseMaster
 	msgbox SaffronCityDojo_Text_ProvedYourselfOffensive, MSGBOX_DEFAULT
 	setvar VAR_TEMP_1, SPECIES_HITMONCHAN
 	givemon SPECIES_HITMONCHAN, 25, ITEM_NONE
@@ -75,6 +76,8 @@ SaffronCityDojo_Text_ProvedYourselfOffensive::
 	.string "of surviving the strongest offense!\p"
 	.string "For that, you have earned this\n"
 	.string "Pokémon... Hitmonchan!$"
+
+SaffronCity_Dojo_EventScript_DefeatOffenseMaster::
 
 SaffronCity_Dojo_EventScript_HitmonchanParty::
 	call SaffronCity_Dojo_EventScript_GetHitmonchan
@@ -123,6 +126,7 @@ SaffronCity_Dojo_DefenseMaster::
 	goto_if_unset FLAG_DOJO_DEFENSE_1, SaffronCity_Dojo_EventScript_DefeatMyPupils
 	goto_if_unset FLAG_DOJO_DEFENSE_2, SaffronCity_Dojo_EventScript_DefeatMyPupils
 	goto_if_unset FLAG_DOJO_DEFENSE_3, SaffronCity_Dojo_EventScript_DefeatMyPupils
+	goto_if_unset FLAG_DOJO_DEFENSE_MASTER_DEFEATED, SaffronCity_Dojo_EventScript_DefeatDefenseMaster
 	msgbox SaffronCityDojo_Text_ProvedYourselfDefensive, MSGBOX_DEFAULT
 	setvar VAR_TEMP_1, SPECIES_HITMONLEE
 	givemon SPECIES_HITMONLEE, 25, ITEM_NONE
@@ -156,6 +160,8 @@ SaffronCityDojo_Text_ProvedYourselfDefensive::
 	.string "of breaking the strongest defense!\p"
 	.string "For that, you have earned this\n"
 	.string "Pokémon... Hitmonlee!$"
+
+SaffronCity_Dojo_EventScript_DefeatDefenseMaster::
 
 SaffronCity_Dojo_EventScript_HitmonleeParty::
 	call SaffronCity_Dojo_EventScript_GetHitmonlee

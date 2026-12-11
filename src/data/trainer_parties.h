@@ -6226,58 +6226,71 @@ static const struct TrainerMonItemCustomMoves sParty_SchoolKidConan[] = {
     },
 };
 //Saffron Dojo
-static const struct TrainerMonNoItemDefaultMoves sParty_DojoMaster[] = {
+static const struct TrainerMonItemCustomMoves sParty_DojoDefenseMaster[] = { //FEMALE MASTER
     {
-        .iv = 100,
+        .iv = 250,
         .lvl = 37,
         .species = SPECIES_WIGGLYTUFF, //HP
+        .moves = {MOVE_PLAY_ROUGH, MOVE_DOUBLE_EDGE, MOVE_ROLLOUT, MOVE_REST},
     },
     {
-        .iv = 100,
-        .lvl = 37,
-        .species = SPECIES_MACHAMP, //ATTACK
-    },
-    {
-        .iv = 100,
-        .lvl = 37,
-        .species = SPECIES_ALAKAZAM, //SPATTACK
-    },
-    {
-        .iv = 100,
+        .iv = 250,
         .lvl = 37,
         .species = SPECIES_GOLEM, //DEFENSE
+        .moves = {MOVE_ROCK_BLAST, MOVE_STEALTH_ROCK, MOVE_BULLDOZE, MOVE_ROCK_POLISH},
     },
     {
-        .iv = 100,
+        .iv = 250,
         .lvl = 37,
         .species = SPECIES_BLASTOISE, //SPDEFENSE
-    },
-    {
-        .iv = 100,
-        .lvl = 37,
-        .species = SPECIES_RAICHU, //SPEED
+        .moves = {MOVE_AQUA_TAIL, MOVE_PROTECT, MOVE_FLASH_CANNON, MOVE_BITE},
     },
 };
-static const struct TrainerMonNoItemDefaultMoves sParty_DojoHP[] = {
+
+static const struct TrainerMonItemCustomMoves sParty_DojoOffenseMaster[] = { //MALE MASTER
+    {
+        .iv = 250,
+        .lvl = 37,
+        .species = SPECIES_MACHAMP, //ATTACK
+        .moves = {MOVE_SUBMISSION, MOVE_FOCUS_ENERGY, MOVE_VITAL_THROW, MOVE_LOW_KICK},
+    },
+    {
+        .iv = 250,
+        .lvl = 37,
+        .species = SPECIES_ALAKAZAM, //SPATTACK
+        .moves = {MOVE_PSYCHO_CUT, MOVE_PSYBEAM, MOVE_CALM_MIND, MOVE_DISABLE},
+    },
+    {
+        .iv = 250,
+        .lvl = 37,
+        .species = SPECIES_RAICHU, //SPEED
+        .moves = {MOVE_DOUBLE_TEAM, MOVE_QUICK_ATTACK, MOVE_IRON_TAIL, MOVE_DISCHARGE},
+    },
+};
+static const struct TrainerMonItemCustomMoves sParty_DojoHP[] = {
     {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_WIGGLYTUFF, //HP
+        .moves = {MOVE_POUND, MOVE_DISARMING_VOICE, MOVE_DOUBLE_SLAP, MOVE_ROLLOUT},
     },
     {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_WIGGLYTUFF, //HP
+        .moves = {MOVE_POUND, MOVE_DISARMING_VOICE, MOVE_DOUBLE_SLAP, MOVE_ROLLOUT},
     },
     {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_WIGGLYTUFF, //HP
+        .moves = {MOVE_POUND, MOVE_DISARMING_VOICE, MOVE_DOUBLE_SLAP, MOVE_ROLLOUT},
     },
     {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_WIGGLYTUFF, //HP
+        .moves = {MOVE_POUND, MOVE_DISARMING_VOICE, MOVE_DOUBLE_SLAP, MOVE_ROLLOUT},
     },
 };
 static const struct TrainerMonItemCustomMoves sParty_DojoAttack[] = {
@@ -6332,70 +6345,82 @@ static const struct TrainerMonItemCustomMoves sParty_DojoSPAttack[] = {
         .moves = {MOVE_PSYBEAM, MOVE_GUARD_SWAP, MOVE_PSYCHO_CUT, MOVE_FORESIGHT},
     },
 };
-static const struct TrainerMonNoItemDefaultMoves sParty_DojoDefense[] = {
+static const struct TrainerMonItemCustomMoves sParty_DojoDefense[] = {
     {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_GOLEM, //DEFENSE
+        .moves = {MOVE_ROLLOUT, MOVE_ROCK_THROW, MOVE_SLAM, MOVE_MAGNITUDE},
     },
     {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_GOLEM, //DEFENSE
+        .moves = {MOVE_ROLLOUT, MOVE_ROCK_THROW, MOVE_SLAM, MOVE_MAGNITUDE},
     },
     {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_GOLEM, //DEFENSE
+        .moves = {MOVE_ROLLOUT, MOVE_ROCK_THROW, MOVE_SLAM, MOVE_MAGNITUDE},
     },
     {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_GOLEM, //DEFENSE
+        .moves = {MOVE_ROLLOUT, MOVE_ROCK_THROW, MOVE_SLAM, MOVE_MAGNITUDE},
     },
 };
-static const struct TrainerMonNoItemDefaultMoves sParty_DojoSPDefense[] = {
+static const struct TrainerMonItemCustomMoves sParty_DojoSPDefense[] = {
     {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_BLASTOISE, //SP DEFENSE
+        .moves = {MOVE_WATER_PULSE, MOVE_BODY_SLAM, MOVE_TACKLE, MOVE_RAPID_SPIN},
     },
-   {
+    {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_BLASTOISE, //SP DEFENSE
+        .moves = {MOVE_WATER_PULSE, MOVE_BODY_SLAM, MOVE_TACKLE, MOVE_RAPID_SPIN},
     },
-   {
+    {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_BLASTOISE, //SP DEFENSE
+        .moves = {MOVE_WATER_PULSE, MOVE_BODY_SLAM, MOVE_TACKLE, MOVE_RAPID_SPIN},
     },
-   {
+    {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_BLASTOISE, //SP DEFENSE
+        .moves = {MOVE_WATER_PULSE, MOVE_BODY_SLAM, MOVE_TACKLE, MOVE_RAPID_SPIN},
     },
 };
-static const struct TrainerMonNoItemDefaultMoves sParty_DojoSpeed[] = {
+static const struct TrainerMonItemCustomMoves sParty_DojoSpeed[] = {
     {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_RAICHU, //SPEED
+        .moves = {MOVE_FEINT, MOVE_QUICK_ATTACK, MOVE_IRON_TAIL, MOVE_SLAM},
     },
-   {
+    {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_RAICHU, //SPEED
+        .moves = {MOVE_FEINT, MOVE_QUICK_ATTACK, MOVE_IRON_TAIL, MOVE_SLAM},
     },
-   {
+    {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_RAICHU, //SPEED
+        .moves = {MOVE_FEINT, MOVE_QUICK_ATTACK, MOVE_IRON_TAIL, MOVE_SLAM},
     },
-   {
+    {
         .iv = 100,
         .lvl = 35,
         .species = SPECIES_RAICHU, //SPEED
+        .moves = {MOVE_FEINT, MOVE_QUICK_ATTACK, MOVE_IRON_TAIL, MOVE_SLAM},
     },
 };
 //Saffron Gym

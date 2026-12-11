@@ -3936,7 +3936,7 @@ const struct Trainer gTrainers[] = {
         .party = {.ItemCustomMoves = sParty_DojoAttack}
     },
     [SPARRING_PARTNER_DEFENSE] = {
-        .partyFlags = F_TRAINER_PARTY_HELD_ITEM,
+        .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
         .trainerClass = TRAINER_CLASS_BLACK_BELT,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
         .trainerPic = TRAINER_PIC_BLACK_BELT,
@@ -3945,7 +3945,7 @@ const struct Trainer gTrainers[] = {
         .doubleBattle = FALSE,
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_DojoDefense),
-        .party = {.NoItemDefaultMoves = sParty_DojoDefense}
+        .party = {.ItemCustomMoves = sParty_DojoDefense}
     },
     [SPARRING_PARTNER_SPATTACK] = {
         .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
@@ -3960,7 +3960,7 @@ const struct Trainer gTrainers[] = {
         .party = {.ItemCustomMoves = sParty_DojoSPAttack}
     },
     [SPARRING_PARTNER_SPDEFENSE] = {
-        .partyFlags = F_TRAINER_PARTY_HELD_ITEM,
+        .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
         .trainerClass = TRAINER_CLASS_BLACK_BELT,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
         .trainerPic = TRAINER_PIC_BLACK_BELT,
@@ -3969,10 +3969,10 @@ const struct Trainer gTrainers[] = {
         .doubleBattle = FALSE,
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_DojoSPDefense),
-        .party = {.NoItemDefaultMoves = sParty_DojoSPDefense}
+        .party = {.ItemCustomMoves = sParty_DojoSPDefense}
     },
     [SPARRING_PARTNER_SPEED] = {
-        .partyFlags = F_TRAINER_PARTY_HELD_ITEM,
+        .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
         .trainerClass = TRAINER_CLASS_BLACK_BELT,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
         .trainerPic = TRAINER_PIC_BLACK_BELT,
@@ -3981,10 +3981,10 @@ const struct Trainer gTrainers[] = {
         .doubleBattle = FALSE,
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_DojoSpeed),
-        .party = {.NoItemDefaultMoves = sParty_DojoSpeed}
+        .party = {.ItemCustomMoves = sParty_DojoSpeed}
     },
     [SPARRING_PARTNER_HP] = {
-        .partyFlags = F_TRAINER_PARTY_HELD_ITEM,
+        .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
         .trainerClass = TRAINER_CLASS_BLACK_BELT,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
         .trainerPic = TRAINER_PIC_BLACK_BELT,
@@ -3993,19 +3993,31 @@ const struct Trainer gTrainers[] = {
         .doubleBattle = FALSE,
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_DojoHP),
-        .party = {.NoItemDefaultMoves = sParty_DojoHP}
+        .party = {.ItemCustomMoves = sParty_DojoHP}
     },
-    [SAFFRON_DOJO_MASTER] = {
-        .partyFlags = F_TRAINER_PARTY_HELD_ITEM,
-        .trainerClass = TRAINER_CLASS_BLACK_BELT,
+    [SAFFRON_DEFENSE_MASTER] = {
+        .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
+        .trainerClass = TRAINER_CLASS_EXPERT,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-        .trainerPic = TRAINER_PIC_BLACK_BELT,
-        .trainerName = _("Koichi"),
+        .trainerPic = TRAINER_PIC_EXPERT_F,
+        .trainerName = _("Dottie"),
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
-        .partySize = ARRAY_COUNT(sParty_DojoMaster),
-        .party = {.NoItemDefaultMoves = sParty_DojoMaster}
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_CHECK_VIABILITY| AI_FLAG_TRY_TO_FAINT| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
+        .partySize = ARRAY_COUNT(sParty_DojoDefenseMaster),
+        .party = {.ItemCustomMoves = sParty_DojoDefenseMaster}
+    },
+    [SAFFRON_OFFENSE_MASTER] = {
+        .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
+        .trainerClass = TRAINER_CLASS_EXPERT,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
+        .trainerPic = TRAINER_PIC_EXPERT_M,
+        .trainerName = _("Marlon"),
+        .items = {},
+        .doubleBattle = FALSE,
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_CHECK_VIABILITY| AI_FLAG_TRY_TO_FAINT| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
+        .partySize = ARRAY_COUNT(sParty_DojoOffenseMaster),
+        .party = {.ItemCustomMoves = sParty_DojoOffenseMaster}
     },
 //Saffron Gym
     [TRAINER_LEADER_SABRINA] = {
