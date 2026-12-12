@@ -29,10 +29,9 @@ SaffronCity_Dojo_OffenseMaster::
 	faceplayer
 	goto_if_set FLAG_RECEIVED_HITMONCHAN, SaffronCity_Dojo_TrainWithMyPupils
 	goto_if_set FLAG_DOJO_OFFENSE_MASTER_DEFEATED, SaffronCity_Dojo_EventScript_DefeatOffenseMaster
-	msgbox SaffronCity_Dojo_Text_IAmTheOffenseMaster, MSGBOX_DEFAULT
-	goto_if_unset FLAG_DOJO_OFFENSE_1, SaffronCity_Dojo_EventScript_DefeatMyPupils
-	goto_if_unset FLAG_DOJO_OFFENSE_2, SaffronCity_Dojo_EventScript_DefeatMyPupils
-	goto_if_unset FLAG_DOJO_OFFENSE_3, SaffronCity_Dojo_EventScript_DefeatMyPupils
+	goto_if_unset FLAG_DOJO_OFFENSE_1, SaffronCity_Dojo_EventScript_DefeatMyPupilsOffense
+	goto_if_unset FLAG_DOJO_OFFENSE_2, SaffronCity_Dojo_EventScript_DefeatMyPupilsOffense
+	goto_if_unset FLAG_DOJO_OFFENSE_3, SaffronCity_Dojo_EventScript_DefeatMyPupilsOffense
 	trainerbattle_single SAFFRON_OFFENSE_MASTER, SaffronCity_Dojo_Text_MasterIntro, SaffronCity_Dojo_Text_MasterDefeat
 	setflag FLAG_DOJO_OFFENSE_MASTER_DEFEATED
 	msgbox SaffronCity_Dojo_Text_MasterPostBattle MSGBOX_AUTOCLOSE
@@ -45,12 +44,30 @@ SaffronCity_Dojo_Text_IAmTheOffenseMaster::
 	.string "offense, and their Pokémon all\l"
 	.string "reflect that.$"
 
-SaffronCity_Dojo_EventScript_DefeatMyPupils::
-	msgbox SaffronCity_Dojo_Text_DefeatThemAll, MSGBOX_DEFAULT
+SaffronCity_Dojo_EventScript_DefeatMyPupilsDefense::
+	msgbox SaffronCity_Dojo_Text_DefeatThemAllDefense, MSGBOX_DEFAULT
 	release
 	end
 
-SaffronCity_Dojo_Text_DefeatThemAll::
+SaffronCity_Dojo_Text_DefeatThemAllDefense::
+	.string "I am the Defense Master.\p"
+	.string "My pupils have mastered the art\n"
+	.string "offense, and their Pokémon all\l"
+	.string "reflect that.\p"
+	.string "If you can defeat all my pupils,\n"
+	.string "I will reward you with a special\l"
+	.string "Pokémon!$"
+
+SaffronCity_Dojo_EventScript_DefeatMyPupilsOffense::
+	msgbox SaffronCity_Dojo_Text_DefeatThemAllOffense, MSGBOX_DEFAULT
+	release
+	end
+
+SaffronCity_Dojo_Text_DefeatThemAllOffense::
+	.string "I am the Offense Master.\p"
+	.string "My pupils have mastered the art\n"
+	.string "offense, and their Pokémon all\l"
+	.string "reflect that.\p"
 	.string "If you can defeat all my pupils,\n"
 	.string "I will reward you with a special\l"
 	.string "Pokémon!$"
@@ -69,6 +86,7 @@ SaffronCity_Dojo_Text_TrainWithMyPupilsOffense::
 	.string "training.$"
 
 SaffronCityDojo_Text_ProvedYourselfOffensive::
+	.string "You were a formidable opponent.\p"
 	.string "I see you've proven yourself capable\n"
 	.string "of surviving the strongest offense!\p"
 	.string "For that, you have earned this\n"
@@ -127,10 +145,9 @@ SaffronCity_Dojo_DefenseMaster::
 	faceplayer
 	goto_if_set FLAG_RECEIVED_HITMONLEE, SaffronCity_Dojo_TrainWithMyPupilsDefense
 	goto_if_set FLAG_DOJO_DEFENSE_MASTER_DEFEATED, SaffronCity_Dojo_EventScript_DefeatDefenseMaster
-	msgbox SaffronCity_Dojo_Text_IAmTheDefenseMaster, MSGBOX_DEFAULT
-	goto_if_unset FLAG_DOJO_DEFENSE_1, SaffronCity_Dojo_EventScript_DefeatMyPupils
-	goto_if_unset FLAG_DOJO_DEFENSE_2, SaffronCity_Dojo_EventScript_DefeatMyPupils
-	goto_if_unset FLAG_DOJO_DEFENSE_3, SaffronCity_Dojo_EventScript_DefeatMyPupils
+	goto_if_unset FLAG_DOJO_DEFENSE_1, SaffronCity_Dojo_EventScript_DefeatMyPupilsDefense
+	goto_if_unset FLAG_DOJO_DEFENSE_2, SaffronCity_Dojo_EventScript_DefeatMyPupilsDefense
+	goto_if_unset FLAG_DOJO_DEFENSE_3, SaffronCity_Dojo_EventScript_DefeatMyPupilsDefense
 	trainerbattle_single SAFFRON_DEFENSE_MASTER, SaffronCity_Dojo_Text_MasterIntro, SaffronCity_Dojo_Text_MasterDefeat
 	setflag FLAG_DOJO_DEFENSE_MASTER_DEFEATED
 	msgbox SaffronCity_Dojo_Text_MasterPostBattle MSGBOX_AUTOCLOSE
@@ -151,7 +168,7 @@ SaffronCity_Dojo_Text_MasterDefeat:
 	.string "I've seen enough.$"
 
 SaffronCity_Dojo_Text_MasterPostBattle:
-	.string "You were a formidable opponent.$"
+	.string "Perhaps I could learn from you...$"
 
 SaffronCity_Dojo_TrainWithMyPupilsDefense::
 	msgbox SaffronCity_Dojo_Text_TrainWithMyPupilsDefense, MSGBOX_DEFAULT
@@ -167,6 +184,7 @@ SaffronCity_Dojo_Text_TrainWithMyPupilsDefense::
 	.string "training as well.$"
 
 SaffronCityDojo_Text_ProvedYourselfDefensive::
+	.string "You were a formidable opponent.\p"
 	.string "I see you've proven yourself capable\n"
 	.string "of breaking the strongest defense!\p"
 	.string "For that, you have earned this\n"
