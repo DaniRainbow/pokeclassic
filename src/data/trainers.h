@@ -251,7 +251,7 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("{B_RIVAL_NAME}"),
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT,
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_CHECK_VIABILITY| AI_FLAG_TRY_TO_FAINT| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_RivalOptionalBattle),
         .party = {.NoItemDefaultMoves = sParty_RivalOptionalBattle},
     },
@@ -265,7 +265,7 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("{B_RIVAL_NAME}"),
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT,
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_CHECK_VIABILITY| AI_FLAG_TRY_TO_FAINT| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_RivalCeruleanCity),
         .party = {.NoItemDefaultMoves = sParty_RivalCeruleanCity},
     },
@@ -279,7 +279,7 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("{B_RIVAL_NAME}"),
         .items = {ITEM_POTION, ITEM_POTION, ITEM_POTION, ITEM_POTION},
         .doubleBattle = TRUE,
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT,
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_CHECK_VIABILITY| AI_FLAG_TRY_TO_FAINT| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_RivalSSAnne),
         .party = {.ItemDefaultMoves = sParty_RivalSSAnne},
     },
@@ -955,7 +955,7 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("Duo"),
         .items = {},
         .doubleBattle = TRUE,
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE || AI_FLAG_TRY_TO_FAINT,
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_CHECK_VIABILITY| AI_FLAG_TRY_TO_FAINT| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_RocketDuo1),
         .party = {.NoItemDefaultMoves = sParty_RocketDuo1}
     },
@@ -1125,7 +1125,7 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("Duo"),
         .items = {},
         .doubleBattle = TRUE,
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE || AI_FLAG_TRY_TO_FAINT,
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_CHECK_VIABILITY| AI_FLAG_TRY_TO_FAINT| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_RocketDuoNuggetBridge),
         .party = {.NoItemDefaultMoves = sParty_RocketDuoNuggetBridge}
     },
@@ -1468,7 +1468,7 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("Arthur"),
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT,
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_TRY_TO_FAINT,
         .partySize = ARRAY_COUNT(sParty_GentlemanArthur),
         .party = {.NoItemDefaultMoves = sParty_GentlemanArthur}
     },
@@ -2533,7 +2533,7 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("Duo"),
         .items = {ITEM_FULL_RESTORE},
         .doubleBattle = TRUE,
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT,
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_CHECK_VIABILITY| AI_FLAG_TRY_TO_FAINT| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_PokemonTowerJessieJames),
         .party = {.NoItemDefaultMoves = sParty_PokemonTowerJessieJames}
     },
@@ -2727,7 +2727,7 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("Duo"),
         .items = {ITEM_FULL_RESTORE},
         .doubleBattle = TRUE,
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT,
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_CHECK_VIABILITY| AI_FLAG_TRY_TO_FAINT| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_RooftopJessieJames),
         .party = {.NoItemDefaultMoves = sParty_RooftopJessieJames}
     },
@@ -2961,7 +2961,7 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("Jessie"),
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT,
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_CHECK_VIABILITY| AI_FLAG_TRY_TO_FAINT| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_RocketHideoutJessie),
         .party = {.NoItemDefaultMoves = sParty_RocketHideoutJessie}
     },
@@ -2973,7 +2973,7 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("James"),
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT,
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_CHECK_VIABILITY| AI_FLAG_TRY_TO_FAINT| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_RocketHideoutJames),
         .party = {.NoItemDefaultMoves = sParty_RocketHideoutJames}
     },
@@ -3924,7 +3924,7 @@ const struct Trainer gTrainers[] = {
 	},
 //Saffron Dojo
     [SPARRING_PARTNER_ATTACK] = {
-        .partyFlags = F_TRAINER_PARTY_HELD_ITEM,
+        .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
         .trainerClass = TRAINER_CLASS_BLACK_BELT,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
         .trainerPic = TRAINER_PIC_BLACK_BELT,
@@ -3933,10 +3933,10 @@ const struct Trainer gTrainers[] = {
         .doubleBattle = FALSE,
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_DojoAttack),
-        .party = {.NoItemCustomMoves = sParty_DojoAttack}
+        .party = {.ItemCustomMoves = sParty_DojoAttack}
     },
     [SPARRING_PARTNER_DEFENSE] = {
-        .partyFlags = F_TRAINER_PARTY_HELD_ITEM,
+        .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
         .trainerClass = TRAINER_CLASS_BLACK_BELT,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
         .trainerPic = TRAINER_PIC_BLACK_BELT,
@@ -3945,10 +3945,10 @@ const struct Trainer gTrainers[] = {
         .doubleBattle = FALSE,
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_DojoDefense),
-        .party = {.NoItemDefaultMoves = sParty_DojoDefense}
+        .party = {.ItemCustomMoves = sParty_DojoDefense}
     },
     [SPARRING_PARTNER_SPATTACK] = {
-        .partyFlags = F_TRAINER_PARTY_CUSTOM_MOVESET,
+        .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
         .trainerClass = TRAINER_CLASS_BLACK_BELT,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
         .trainerPic = TRAINER_PIC_BLACK_BELT,
@@ -3957,10 +3957,10 @@ const struct Trainer gTrainers[] = {
         .doubleBattle = FALSE,
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_DojoSPAttack),
-        .party = {.NoItemDefaultMoves = sParty_DojoSPAttack}
+        .party = {.ItemCustomMoves = sParty_DojoSPAttack}
     },
     [SPARRING_PARTNER_SPDEFENSE] = {
-        .partyFlags = F_TRAINER_PARTY_HELD_ITEM,
+        .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
         .trainerClass = TRAINER_CLASS_BLACK_BELT,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
         .trainerPic = TRAINER_PIC_BLACK_BELT,
@@ -3969,10 +3969,10 @@ const struct Trainer gTrainers[] = {
         .doubleBattle = FALSE,
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_DojoSPDefense),
-        .party = {.NoItemDefaultMoves = sParty_DojoSPDefense}
+        .party = {.ItemCustomMoves = sParty_DojoSPDefense}
     },
     [SPARRING_PARTNER_SPEED] = {
-        .partyFlags = F_TRAINER_PARTY_HELD_ITEM,
+        .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
         .trainerClass = TRAINER_CLASS_BLACK_BELT,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
         .trainerPic = TRAINER_PIC_BLACK_BELT,
@@ -3981,10 +3981,10 @@ const struct Trainer gTrainers[] = {
         .doubleBattle = FALSE,
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_DojoSpeed),
-        .party = {.NoItemDefaultMoves = sParty_DojoSpeed}
+        .party = {.ItemCustomMoves = sParty_DojoSpeed}
     },
     [SPARRING_PARTNER_HP] = {
-        .partyFlags = F_TRAINER_PARTY_HELD_ITEM,
+        .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
         .trainerClass = TRAINER_CLASS_BLACK_BELT,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
         .trainerPic = TRAINER_PIC_BLACK_BELT,
@@ -3993,19 +3993,31 @@ const struct Trainer gTrainers[] = {
         .doubleBattle = FALSE,
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_DojoHP),
-        .party = {.NoItemDefaultMoves = sParty_DojoHP}
+        .party = {.ItemCustomMoves = sParty_DojoHP}
     },
-    [SAFFRON_DOJO_MASTER] = {
-        .partyFlags = F_TRAINER_PARTY_HELD_ITEM,
-        .trainerClass = TRAINER_CLASS_BLACK_BELT,
+    [SAFFRON_DEFENSE_MASTER] = {
+        .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
+        .trainerClass = TRAINER_CLASS_EXPERT,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-        .trainerPic = TRAINER_PIC_BLACK_BELT,
-        .trainerName = _("Koichi"),
+        .trainerPic = TRAINER_PIC_EXPERT_F,
+        .trainerName = _("Dottie"),
         .items = {},
         .doubleBattle = FALSE,
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
-        .partySize = ARRAY_COUNT(sParty_DojoMaster),
-        .party = {.NoItemDefaultMoves = sParty_DojoMaster}
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_CHECK_VIABILITY| AI_FLAG_TRY_TO_FAINT| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
+        .partySize = ARRAY_COUNT(sParty_DojoDefenseMaster),
+        .party = {.ItemCustomMoves = sParty_DojoDefenseMaster}
+    },
+    [SAFFRON_OFFENSE_MASTER] = {
+        .partyFlags = F_TRAINER_PARTY_HELD_ITEM | F_TRAINER_PARTY_CUSTOM_MOVESET,
+        .trainerClass = TRAINER_CLASS_EXPERT,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
+        .trainerPic = TRAINER_PIC_EXPERT_M,
+        .trainerName = _("Marlon"),
+        .items = {},
+        .doubleBattle = FALSE,
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_CHECK_VIABILITY| AI_FLAG_TRY_TO_FAINT| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
+        .partySize = ARRAY_COUNT(sParty_DojoOffenseMaster),
+        .party = {.ItemCustomMoves = sParty_DojoOffenseMaster}
     },
 //Saffron Gym
     [TRAINER_LEADER_SABRINA] = {
@@ -4341,7 +4353,7 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("Duo"),
         .items = {},
         .doubleBattle = TRUE,
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT,
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_CHECK_VIABILITY| AI_FLAG_TRY_TO_FAINT| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_HideoutJessieJames),
         .party = {.NoItemDefaultMoves = sParty_HideoutJessieJames}
     },
@@ -4353,7 +4365,7 @@ const struct Trainer gTrainers[] = {
         .trainerName = _("Duo"),
         .items = {},
         .doubleBattle = TRUE,
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT,
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE| AI_FLAG_CHECK_VIABILITY| AI_FLAG_TRY_TO_FAINT| AI_FLAG_HP_AWARE| AI_FLAG_SMART_SWITCHING,
         .partySize = ARRAY_COUNT(sParty_SilphCoJessieJames),
         .party = {.NoItemDefaultMoves = sParty_SilphCoJessieJames}
     },
