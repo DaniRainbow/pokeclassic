@@ -47,7 +47,7 @@ CinnabarIsland_Text_GhostStory::
 	.string "stories about the Pokémon Mansion.\p"
 	.string "My favorite was the one about there\n"
 	.string "being an Old Treasure Map hidden\l"
-	.string "somehwere inside!$"
+	.string "somewhere inside!$"
 
 CinnabarIsland_EventScript_IslandSign::
 	msgbox CinnabarIsland_Text_IslandSign, MSGBOX_SIGN
