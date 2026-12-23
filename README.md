@@ -1,15 +1,15 @@
 # PokéClassic
 ## Status: Version 1.5.2 released!
-### DaniRainbow's fork: In maintance mode. Enjoy the latest release!
+### DaniRainbow's fork: In maintance mode. Enjoy the latest release! Testing branch may have improvements that are not ready for a full new release.
 
 PokéClassic is a recreation of Pokémon Yellow, recreated in the Pokémon Emerald engine. Revisit your classic adventures through Kanto with new features, questlines, and post game content!
 This fork was created to address the unfixed issues with the original repository and accomplished unofficial PokéClassic 1.4 and 1.5 releases. v1.5 will close out this chapter.
 # Getting PokeClassic
 This repository builds the following ROM:
 
-* pokeClassic.gba `sha1: D4F32E60D5CAED7A09A0C12436D89132E83541E6`
+* pokeClassic.gba `sha1: 2e0a42092c3ad93dd05faf4d73ebed94a9335a41`
 
-**updated 12/13/2026**
+**updated 12/23/2026**
 
 To compile this ROM yourself, see [Pret's Installation Guide](https://github.com/pret/pokeemerald/blob/master/INSTALL.md) on how to get started with the decompilations. Then, clone this branch and build the ROM by changing "pokeemerald" to "pokeclassic" in the instructions.
 
@@ -51,7 +51,7 @@ Thank you to PRET Discord members redspoon, Kurausukun, melody, GriffinR, Fiasco
 
 Thank you to RHH (Rom Hacking Hideout) and RHH Discord members Jasper 3, surskitty, Alex, RavePossum, Katy, Viridian, RWXO, and hedara. Thank you to Team Aqua's Hideout Discord members Lhea and hedara.
 
-Bug Catchers: Fantom6464, JaxterHawk, Nadamari, CodeKairos, raoul_duke1337, Vazromi92, faithmhui, Headlocker03, Liquid Justice, RiftyBusiness, Lil Dill, Appropriate-Box-7312
+Bug Catchers: Fantom6464, JaxterHawk, Nadamari, CodeKairos, raoul_duke1337, Vazromi92, faithmhui, Headlocker03, Liquid Justice, RiftyBusiness, Lil Dill, Appropriate-Box-7312, patburke.
 
 Special thanks to Lil Dill for always being happy to consult on my projects. Special thanks to Meara, Marzi, Mayu, Lhea, and Exclsior. Special thanks to Black Belt Jiraiya for helping with Hex Maniac Camran. :D
 
