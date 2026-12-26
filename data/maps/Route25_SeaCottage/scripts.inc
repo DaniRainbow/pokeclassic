@@ -583,7 +583,7 @@ Route25_SeaCottage_Text_MyIdea::
 	.string "Anyway, I'm glad you came by.\n"
 	.string "I've been working on some upgrades for\l"
 	.string "the DexNav.\p"
-	.string "I think this upgrade will be realy useful!$"
+	.string "I think this upgrade will be really useful!$"
 
 Route25_SeaCottage_Text_GetDetectorMode::
 	.string "Bill upgraded your DexNav!\n"
