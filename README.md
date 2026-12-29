@@ -7,9 +7,9 @@ This fork was created to address the unfixed issues with the original repository
 # Getting PokeClassic
 This repository builds the following ROM:
 
-* pokeClassic.gba `sha1: 2e0a42092c3ad93dd05faf4d73ebed94a9335a41`
+* pokeClassic.gba `sha1: f24f51ba121514a6ebe8ca604214c2f5d40a2570`
 
-**updated 12/23/2026**
+**updated 12/29/2026**
 
 To compile this ROM yourself, see [Pret's Installation Guide](https://github.com/pret/pokeemerald/blob/master/INSTALL.md) on how to get started with the decompilations. Then, clone this branch and build the ROM by changing "pokeemerald" to "pokeclassic" in the instructions.
 
