@@ -1270,7 +1270,7 @@ BattleFrontier_ExchangeServiceCorner_Text_ConfirmRESETCandy:
 	.string "Is that correct?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_HPCandy::
-    .string "Raises a Pokémon'score HP stat.$"
+    .string "Raises a Pokémon's core HP stat.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ATKCandy::
     .string "Raises a Pokémon's core Attack stat.$"
